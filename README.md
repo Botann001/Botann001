@@ -1,64 +1,66 @@
-![BOTAN — LV.24 Full-Stack Developer](banner-pixel.svg)
+<div align="center">
 
-# 🎮 BOTAN — Character Sheet
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:ff5722&height=220&section=header&text=Halo,%20saya%20Botan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%20%E2%80%A2%20Desktop%20%E2%80%A2%20Web&descAlignY=56" width="100%" alt="Halo, saya Botan"/>
 
-> *Player One, siap lanjut quest berikutnya.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=FF5722&center=true&vCenter=true&width=600&lines=Mahasiswa+FTI+UNISKA;Ngoding+aplikasi+Android+dengan+Kotlin;Bikin+cuaca+turun+di+desktop+pakai+C%23;Meracik+web+portofolio+yang+interaktif" alt="Tentang Botan"/>
 
-## 🧑‍💻 Player Card
+</div>
 
-| | |
-|---|---|
-| **Nama** | Botan (Muhammad Okta Maulana) |
-| **Level** | 24 |
-| **Class** | Full-Stack Developer |
-| **Guild** | FTI — UNISKA Muhammad Arsyad Al Banjari |
-| **Lokasi** | Kalimantan Selatan, Indonesia |
-| **Quest aktif** | Skripsi + proyek pribadi — lulus Desember 2026 |
-| **Status** | 🟢 Online |
+## 👋 Tentang Saya
 
-## ⚔️ Skill Tree
-
-```text
-Kotlin      ████████████████████  38%
-C#          █████████             18%
-JavaScript  █████████             17%
-PHP         █████                 10%
-CSS         ████                   7%
-HTML        ███                    6%
+```kotlin
+object Botan {
+    val kampus  = "FTI - UNISKA Muhammad Arsyad Al Banjari"
+    val daerah  = "Kalimantan Selatan, Indonesia"
+    val fokus   = listOf("Android", "Desktop Windows", "Web")
+    val kini    = "Mengerjakan skripsi + proyek pribadi"
+}
 ```
 
-## 🎒 Inventory — Proyek
+## 🛠️ Tech Stack
 
-| Item | Deskripsi | Build |
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=kotlin,cs,js,react,vite,threejs,php,python,java,html,css&perline=6" alt="Kotlin, C#, JavaScript, React, Vite, Three.js, PHP, Python, Java, HTML, CSS"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=androidstudio,vscode,git,github" alt="Android Studio, VS Code, Git, GitHub"/>
+
+</div>
+
+## 🚀 Proyek Unggulan
+
+| Proyek | Deskripsi | Teknologi |
 |---|---|---|
 | 🌦️ [**BoWeather**](https://github.com/Botann001/BoWeather) | Efek cuaca transparan di desktop Windows dengan fisika jendela interaktif. [Unduh rilis](https://github.com/Botann001/BoWeather/releases/latest) | C# · WinForms |
 | 🎵 [**Kord**](https://github.com/Botann001/Kord) | Pemutar musik Android: lagu lokal + streaming musik legal dari Jamendo | Kotlin · Jetpack Compose · Media3 |
 | ⚡ [**BrutalDownloader**](https://github.com/Botann001/BrutalDownloader) | Pengunduh media publik bergaya Neo-Brutalism | Kotlin · Android |
 | 👻 [**Spooky Study Planner**](https://github.com/Botann001/spooky-study-planner) | Perencana belajar untuk hackathon Kiroween 2026. [Live](https://botann001.github.io/spooky-study-planner/) · [Demo](https://youtu.be/Khv3_v9xPVg) | React · Vite |
-| 📡 [**Token Radar**](https://github.com/Botann001/makefun-token-radar-01) | Radar peluncuran token: ranking protokol pra-token berdasarkan implied value + farm plan (bounty make.fun) | JavaScript |
-| ♟️ [**Tiny Chess Engine**](https://github.com/Botann001/makefun-tiny-chess-01) | Engine catur terkuat dalam ≤ 4 KB Python (bounty make.fun) | Python |
-| 🪪 [**Portfolio Botan**](https://github.com/Botann001/botan-portfolio-react) | Portofolio satu halaman dengan Lanyard 3D dan Infinite Menu — live di [botann.tech](https://botann.tech) | React · Three.js |
+| 🪪 [**Botan® Portfolio**](https://github.com/Botann001/botan-portfolio-react) | Portofolio satu halaman dengan Lanyard 3D dan Infinite Menu | React · Three.js |
 | 🎭 [**my-datadiri**](https://github.com/Botann001/my-datadiri) | Portofolio web interaktif bergaya Persona | HTML · CSS · JS |
 
-## 🏆 Achievements
+## 📊 Statistik GitHub
 
-- 👻 **Kiroween 2026** — Spooky Study Planner lolos submit (Costume Contest + Best Student)
-- 💰 **make.fun bounties** — Token Radar & Tiny Chess Engine (≤ 4 KB Python)
-- 🎬 **YouTube** — Video sains Kenapa Bisa + Shorts mobil miniatur di [**@Botan22222**](https://www.youtube.com/@Botan22222)
+<div align="center">
 
-## 📈 XP & Streak
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Botann001&theme=tokyonight" alt="Statistik GitHub"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Botann001&theme=tokyonight" alt="Bahasa terpopuler"/>
 
-![Statistik GitHub](https://github-readme-stats.vercel.app/api?username=Botann001&show_icons=true&theme=tokyonight&hide_border=true)
-![Bahasa terpopuler](https://github-readme-stats.vercel.app/api/top-langs/?username=Botann001&layout=compact&theme=tokyonight&hide_border=true)
+<br/>
 
-![Streak GitHub](https://streak-stats.demolab.com?user=Botann001&theme=tokyonight&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=Botann001&theme=tokyonight&hide_border=true" alt="Streak GitHub"/>
+
+</div>
 
 ## 📫 Hubungi Saya
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-okta-maulana-7baaa5414/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:2210020039@uniska-bjm.ac.id)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Botan22222)
-[![Website](https://img.shields.io/badge/Website-botann.tech-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://botann.tech)
+<div align="center">
 
----
-🎮 *Press Start to Continue* — © 2026 Botan
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ocvaniespada@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/zxcvbofgtu_/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Botann001)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff5722,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt=""/>
+
+</div>
