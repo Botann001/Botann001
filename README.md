@@ -44,8 +44,8 @@ object Botan {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Botann001&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistik GitHub"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Botann001&layout=compact&theme=tokyonight&hide_border=true" alt="Bahasa terpopuler"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Botann001&theme=tokyonight" alt="Statistik GitHub"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Botann001&theme=tokyonight" alt="Bahasa terpopuler"/>
 
 <br/>
 
